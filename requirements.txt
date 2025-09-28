@@ -1,0 +1,7 @@
+google-api-python-client
+pandas
+vaderSentiment
+python-dotenv 
+matplotlib
+seaborn
+emoji
